@@ -1,7 +1,8 @@
 {
   "about": "Every figure the site states, once. Pages carry <span data-fact=\"key\">value</span>; run python tools/facts.py after editing this file, and python tools/facts.py --check before a PR. Paths are in thegoodengineers/SANKHYA on main at the commit in sankhya_commit.",
   "facts": {
-    "sankhya_commit": {"value": "cb5ef02a", "source": "git rev-parse --short=8 origin/main, 2026-11-23 (after SANKHYA #1325; a0ef19e1..cb5ef02a adds the MIPLIB 2017 benchmark-set run at 3dba456 (#1330), the only figure on this site it changes: 9 -> 7 proved, HiGHS 53 -> 52; the other merges are fixes and docs whose CSVs the site does not cite)"},
+    "sankhya_commit": {"value": "5a838755", "source": "git rev-parse --short=8 origin/main, 2026-12-25 (after SANKHYA #1400, the v1.0.0 results; before it the site was checked at cb5ef02a)"},
+    "release_commit": {"value": "1fc8526b", "source": "git rev-parse --short=8 v1.0.0; the two demos were run with the release archive sankhya-1.0.0-linux-x86_64-cpu.tar.gz on 2026-12-25: demo/crude_blend.mps 214.1459459, 14 checks passed; demo/pooling_haverly.mps with nonconvex=global 400, 9 checks passed"},
     "first_commit_date": {"value": "25 August 2026", "source": "git log --reverse --format=%ad --date=short | head -1 -> 2026-08-25"},
     "tests_total": {"value": "1773", "source": "ctest in the CI Release leg on main at f93f4bc6 (run 44004984949, job 133778026178): 100% tests passed, 0 tests failed out of 1723, then out of 50 in the serial set"},
     "tests_commit": {"value": "f93f4bc6", "source": "git rev-parse --short=8 of the main commit tests_total was read from (CI run 44004984949)"},
